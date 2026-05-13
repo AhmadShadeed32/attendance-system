@@ -112,9 +112,6 @@ In the dashboard:
 
 Created automatically on first server start. Register a real instructor account from the login page once you're up and running; the admin can stay or be removed once others exist.
 
-## Project report
-
-`attendance_system_report.docx` is the full university-style report covering objectives, BOMs for both options, wiring tables, software architecture, the database schema, and testing. Open with Word, Pages, or LibreOffice.
 
 ## 3D-printable enclosure
 
